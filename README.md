@@ -14,5 +14,5 @@ Al seleccionar una placa base específica, el catálogo filtrará automáticamen
 - **Fase 3 (Despliegue):** Alojamiento del entorno web utilizando contenedores independientes (ej. servidor web Apache y motor de base de datos).
 
 ## 👨‍💻 Autores
-- **Carlos Revueltas Carrillo** y equipo.
+- **Lucía Valenzuela Molina** y **Carlos Revueltas Carrillo**.
 - *I.E.S. Virgen del Carmen (Jaén) - Curso 2026/2027*
