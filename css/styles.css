@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Styles */
+header{
+    background-color: #333;
+    color: #ffffff;
+    padding: 0.5em;
+    display: grid;
+    grid-template-columns: 10em 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+}
+
+.logo{
+    width: 10em;
+    text-align: left;
+    grid-row: 1 / span 2;
+}
+
+.header-text{
+    font-size: 2em;
+    margin-top: 0;
+    text-align: center;
+}
+
+.header-subtext{
+    font-size: 1.2em;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* Navigation Styles */
+nav{
+    background-color: #444;
+    padding: 0.5em;
+}
+
+.main-nav ul{
+
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+    padding: 0.5em;
+}
+
+a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.welcome-image{
+    width: 20em;
+}
