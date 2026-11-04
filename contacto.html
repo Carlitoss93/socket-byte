@@ -23,7 +23,7 @@
             <li><a href="almacenamiento.html">Almacenamiento</a></li>
             <li><a href="tarjetas_graficas.html">Tarjetas Gráficas</a></li>
             <li><a href="refrigeracion.html">Refrigeración</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li>
         </ul>
     </nav>
     
@@ -34,21 +34,47 @@
         </ol>
     </nav>
     
-    <main>
-        <h2 class="categoria-titulo">Contacto</h2>
-
-        <div class="producto">
-            <div class="producto-info">
-                <div>
-                    <p>Dirección: Paseo de la Estación 45, Jaén (CP 23007), Andalucía (España)</p>
-                    <p>Teléfono: 953 00 11 22</p>
-                    <p>Email: info@socketandbyte.com</p>
-                </div>
+    <main class="contacto-layout">
+        <section class="contacto-info">
+            <h2>Contacta con nosotros</h2>
+            <div class="contacto-datos">
+                <p>📞 979868535</p>
+                <a href="mailto:socket&byte@gmail.com">socket&amp;byte@gmail.com</a>
             </div>
-            
-            <img src="img/placeholder.jpg" class="producto-img" alt="Mapa">
-        </div>
-        
+            <div class="mapa-contenedor">
+                <img src="img/placeholder.jpg" alt="Mapa de ubicación de Socket & Byte">
+            </div>
+        </section>
+
+        <aside class="formulario-contacto">
+            <h2>CONTACTO</h2>
+            <form>
+                <label for="nombre">
+                    Nombre
+                    <input type="text" id="nombre" name="nombre">
+                </label>
+
+                <label for="apellido">
+                    Apellido
+                    <input type="text" id="apellido" name="apellido">
+                </label>
+
+                <label for="email">
+                    e-mail
+                    <input type="email" id="email" name="email">
+                </label>
+
+                <label for="comentario">
+                    Comentario
+                    <textarea id="comentario" name="comentario"></textarea>
+                </label>
+
+                <div class="formulario-botones">
+                    <button type="submit">Send</button>
+                    <button type="reset">Restart</button>
+                </div>
+            </form>
+        </aside>
     </main>
     
     <footer>
