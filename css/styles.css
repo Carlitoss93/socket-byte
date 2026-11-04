@@ -46,6 +46,14 @@ nav{
     font-size: 0.9em;
 }
 
+.breadcrumb ol{
+    list-style: none;
+    display: flex;
+    gap: 0.5em;
+    margin: 0;
+    padding: 0;
+}
+
 .main-nav ul{
 
     list-style-type: none;
@@ -63,6 +71,7 @@ a{
 main{
     padding: 2em;
     text-align: center;
+    padding-bottom: 5em; 
 }
 
 .welcome-image{
@@ -78,4 +87,76 @@ footer{
     position: fixed;
     bottom: 0;
     width: 100%;
+}
+
+/* Título de la categoría */
+.categoria-titulo {
+    text-align: left;
+    font-size: 2em;
+    margin-bottom: 1em;
+    border-bottom: 2px solid #333;
+    padding-bottom: 0.2em;
+}
+
+/* Tarjeta de cada producto individual */
+.producto {
+    display: flex;
+    align-items: flex-start;
+    gap: 2em;
+    margin-bottom: 2em;
+    padding: 1em;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+}
+
+/* Imagen del producto (el recuadro con la X) */
+.producto-img {
+    width: 15em;
+    height: auto;
+    border: 2px solid #333;
+}
+
+/* Contenedor de la información derecha */
+.producto-info {
+    flex: 1; /* Ocupa el resto del espacio disponible */
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.producto-info h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+.producto-info p {
+    margin-bottom: 1em;
+    line-height: 1.5;
+}
+
+/* Zona de precio y botón de compra */
+.compra-zona {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1em;
+}
+
+.precio {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.btn-carrito {
+    background-color: #333;
+    color: white;
+    padding: 0.5em 1em;
+    border: none;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.btn-carrito:hover {
+    background-color: #555;
 }
