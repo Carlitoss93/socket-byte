@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantilla - Categoria</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- cabecera comun -->
+    <header>
+        <a href="index.html"><img src="img/placeholder.jpg" alt="Logo" class="logo"></a>
+        <h1 class="header-text">Nombre de la web</h1>
+        <h2 class="header-subtext">Eslogan o descripcion corta</h2>
+    </header>
+
+    <!-- menu de navegacion principal -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="categoria.html" class="active">Categoria 1</a></li>
+            <li><a href="categoria.html">Categoria 2</a></li>
+            <li><a href="categoria.html">Categoria 3</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- migas de pan -->
+    <nav class="breadcrumb">
+        <ol>
+            <li><a href="index.html">Inicio</a> &gt; </li>
+            <li>Categoria 1</li>
+        </ol>
+    </nav>
+
+    <!-- layout a dos columnas: catalogo y barra lateral -->
+    <main class="contenedor-principal">
+
+        <!-- columna izquierda: lista de productos -->
+        <section class="seccion-catalogo">
+            <h2 class="categoria-titulo">Nombre de la categoria</h2>
+
+            <!-- producto de ejemplo 1 -->
+            <article class="producto">
+                <img src="img/placeholder.jpg" alt="Imagen del producto" class="producto-img">
+                <div class="producto-info">
+                    <div>
+                        <h3>Nombre del producto 1</h3>
+                        <p>Descripcion breve de las caracteristicas principales.</p>
+                        <p>Segundo parrafo con detalles tecnicos o compatibilidad.</p>
+                    </div>
+                    <div class="compra-zona">
+                        <span class="precio">00,00€</span>
+                        <button type="button" class="btn-carrito">Añadir a la cesta</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- producto de ejemplo 2 -->
+            <article class="producto">
+                <img src="img/placeholder.jpg" alt="Imagen del producto" class="producto-img">
+                <div class="producto-info">
+                    <div>
+                        <h3>Nombre del producto 2</h3>
+                        <p>Descripcion breve de las caracteristicas principales.</p>
+                        <p>Segundo parrafo con detalles tecnicos o compatibilidad.</p>
+                    </div>
+                    <div class="compra-zona">
+                        <span class="precio">00,00€</span>
+                        <button type="button" class="btn-carrito">Añadir a la cesta</button>
+                    </div>
+                </div>
+            </article>
+
+            <p class="paginacion">[ ... ]</p>
+        </section>
+
+        <!-- columna derecha: barra lateral de ofertas o destacados -->
+        <aside class="barra-ofertas">
+            <div class="ofertas-cabecera">
+                <h3>OFERTAS</h3>
+            </div>
+
+            <ul class="lista-ofertas">
+                <li>
+                    <span class="oferta-nombre">Producto en oferta 1</span>
+                    <span class="oferta-precios"><del>99,99€</del> <strong>49,99€</strong></span>
+                </li>
+                <li>
+                    <span class="oferta-nombre">Producto en oferta 2</span>
+                    <span class="oferta-precios"><del>99,99€</del> <strong>49,99€</strong></span>
+                </li>
+                <li>
+                    <span class="oferta-nombre">Producto en oferta 3</span>
+                    <span class="oferta-precios"><del>99,99€</del> <strong>49,99€</strong></span>
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <!-- pie de pagina -->
+    <footer>
+        <p>&copy; 2026 Nombre de la web. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

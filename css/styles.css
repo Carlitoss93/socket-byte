@@ -1,0 +1,226 @@
+/* plantilla base de estilos en tonos neutros */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* evita que padding y bordes sumen ancho extra */
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* cabecera con grid simetrico para centrar el titulo */
+header{
+    background-color: #dddddd;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 6em 1fr 6em; /* 3 columnas: logo, titulo centrado y hueco igual */
+    grid-template-rows: auto auto;
+    align-items: center;
+}
+
+header > a{
+    grid-row: 1 / span 2; /* el enlace del logo ocupa 2 filas de alto, como rowspan=2 */
+}
+
+.logo{
+    display: block;
+    width: 5em;
+}
+
+.header-text{
+    grid-column: 2; /* va en la columna central */
+    text-align: center;
+    font-size: 2em;
+}
+
+.header-subtext{
+    grid-column: 2;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: normal;
+    color: #555;
+}
+
+/* barra de navegacion y migas de pan */
+nav{
+    background-color: #cccccc;
+    padding: 0.5em;
+}
+
+.main-nav ul{
+    list-style: none; /* quita los puntos de la lista */
+    display: flex;
+    justify-content: center; /* centra los enlaces en medio */
+    flex-wrap: wrap; /* si no caben pasan abajo */
+    gap: 0.5em;
+}
+
+.main-nav a{
+    display: inline-block;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    color: #222;
+    text-decoration: none;
+}
+
+.main-nav a:hover{
+    background-color: #bbbbbb;
+}
+
+.main-nav a.active{
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.breadcrumb{
+    background-color: #e5e5e5;
+    padding: 0.5em 1.5em;
+    font-size: 0.9em;
+}
+
+.breadcrumb ol{
+    list-style: none;
+    display: flex;
+    gap: 0.5em;
+}
+
+.breadcrumb a{
+    color: #555;
+    text-decoration: none;
+}
+
+/* contenido principal */
+main{
+    padding: 2em;
+    padding-bottom: 5em; /* hueco abajo para que el footer fijo no tape contenido */
+    text-align: center;
+}
+
+.welcome-image{
+    margin-top: 1em;
+    width: 35em;
+    max-width: 100%; /* evita que se salga en pantallas pequeñas */
+}
+
+/* pie de pagina fijo abajo */
+footer{
+    background-color: #dddddd;
+    text-align: center;
+    padding: 1em;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* layout de dos columnas para paginas de categoria */
+.contenedor-principal{
+    display: flex;
+    align-items: flex-start; /* alinea ambas columnas arriba */
+    gap: 2em;
+    text-align: left;
+}
+
+.seccion-catalogo{
+    flex: 3; /* ocupa aprox el 75% del ancho */
+}
+
+.categoria-titulo{
+    font-size: 1.8em;
+    border-bottom: 2px solid #999;
+    padding-bottom: 0.25em;
+    margin-bottom: 1em;
+}
+
+/* tarjeta de producto */
+.producto{
+    display: flex;
+    align-items: flex-start;
+    gap: 1.5em;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 1em;
+    margin-bottom: 1.5em;
+}
+
+.producto-img{
+    width: 12em;
+    height: auto;
+    border: 1px solid #cccccc;
+}
+
+.producto-info{
+    flex: 1; /* ocupa el espacio restante a la derecha */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.producto-info h3{
+    margin-bottom: 0.5em;
+}
+
+.producto-info p{
+    margin-bottom: 0.6em;
+    line-height: 1.4;
+}
+
+.compra-zona{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1em;
+}
+
+.precio{
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.btn-carrito{
+    background-color: #333333;
+    color: #ffffff;
+    border: none;
+    padding: 0.5em 1em;
+    cursor: pointer;
+}
+
+.paginacion{
+    font-weight: bold;
+    margin-top: 1em;
+}
+
+/* barra lateral derecha */
+.barra-ofertas{
+    flex: 1; /* ocupa aprox el 25% del ancho */
+    min-width: 240px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 1em;
+}
+
+.ofertas-cabecera{
+    border-bottom: 2px solid #999;
+    padding-bottom: 0.4em;
+    margin-bottom: 1em;
+}
+
+.lista-ofertas{
+    list-style: none;
+}
+
+.lista-ofertas li{
+    margin-bottom: 1em;
+    font-size: 0.9em;
+}
+
+.oferta-nombre{
+    display: block; /* salto de linea debajo del nombre */
+    margin-bottom: 0.2em;
+}
+
+.oferta-precios del{
+    color: #999;
+}
