@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socket & Byte - Login</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="header-izq">
+            <span class="btn-menu">☰</span>
+            <img src="img/logo.png" alt="Logo de Socket & Byte" class="logo">
+        </div>
+        <h1 class="header-text">Socket & Byte</h1>
+        <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        <div class="header-der">
+            <a href="cesta.html" class="header-link">Cesta</a>
+            <a href="login.html" class="header-link active">Login</a>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="procesadores.html">Procesadores (CPU)</a></li>
+            <li><a href="placas_base.html">Placas Base</a></li>
+            <li><a href="memoria_ram.html">Memorias RAM</a></li>
+            <li><a href="almacenamiento.html">Almacenamiento</a></li>
+            <li><a href="tarjetas_graficas.html">Tarjetas Gráficas</a></li>
+            <li><a href="refrigeracion.html">Refrigeración</a></li>
+            <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <nav class="breadcrumb">
+        <ol>
+            <li><a href="index.html">Inicio</a> &gt; </li>
+            <li>Login</li>
+        </ol>
+    </nav>
+
+    <main>
+        <section class="login-caja">
+            <div class="login-cabecera">
+                <h2>Inicia sesión para continuar</h2>
+                <a href="#">Regístrate ahora</a>
+            </div>
+
+            <form class="login-form">
+                <input type="text" id="usuario" name="usuario" placeholder="Email o usuario" required>
+                <input type="password" id="password" name="password" placeholder="Contraseña" required>
+
+                <label class="login-recordar">
+                    <input type="checkbox" name="recordar"> Recordar este usuario
+                </label>
+
+                <button type="submit" class="btn-login">Iniciar sesión</button>
+            </form>
+
+            <p class="login-olvido"><a href="#">Olvidé mi contraseña</a></p>
+
+            <p class="login-separador">O continúa con</p>
+
+            <div class="login-social">
+                <button type="button" class="btn-social">Google</button>
+                <button type="button" class="btn-social btn-twitter">Twitter</button>
+                <button type="button" class="btn-social btn-facebook">Facebook</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Socket & Byte. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

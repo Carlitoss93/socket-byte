@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socket & Byte - Cesta</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <div class="header-izq">
+            <span class="btn-menu">☰</span>
+            <img src="img/logo.png" alt="Logo de Socket & Byte" class="logo">
+        </div>
+        <h1 class="header-text">Socket & Byte</h1>
+        <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        <div class="header-der">
+            <a href="cesta.html" class="header-link active">Cesta</a>
+            <a href="login.html" class="header-link">Login</a>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="procesadores.html">Procesadores (CPU)</a></li>
+            <li><a href="placas_base.html">Placas Base</a></li>
+            <li><a href="memoria_ram.html">Memorias RAM</a></li>
+            <li><a href="almacenamiento.html">Almacenamiento</a></li>
+            <li><a href="tarjetas_graficas.html">Tarjetas Gráficas</a></li>
+            <li><a href="refrigeracion.html">Refrigeración</a></li>
+            <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <nav class="breadcrumb">
+        <ol>
+            <li><a href="index.html">Inicio</a> &gt; </li>
+            <li>Cesta</li>
+        </ol>
+    </nav>
+
+    <main class="cesta-layout">
+        <!-- columna izquierda: productos en la cesta -->
+        <section class="cesta-lista">
+            <h2 class="categoria-titulo">Tu Cesta</h2>
+
+            <!-- articulo 1 -->
+            <article class="cesta-item">
+                <img src="img/gigabyte_rx6600_eagle.png" alt="Gigabyte Radeon RX 6600 EAGLE 8GB" class="cesta-img">
+                <div class="cesta-info">
+                    <h3>Gigabyte Radeon RX 6600 EAGLE 8GB</h3>
+                    <p class="precio">219,99€</p>
+                </div>
+                <div class="cesta-controles">
+                    <label class="cesta-check">
+                        <input type="checkbox" checked> Me lo pido
+                    </label>
+                    <div class="cesta-cantidad">
+                        <span>Cant:</span>
+                        <button type="button">-</button>
+                        <span>1</span>
+                        <button type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- articulo 2 -->
+            <article class="cesta-item">
+                <img src="img/noctua_nh_d15.jpg" alt="Noctua NH-D15" class="cesta-img">
+                <div class="cesta-info">
+                    <h3>Noctua NH-D15</h3>
+                    <p class="precio">109,99€</p>
+                </div>
+                <div class="cesta-controles">
+                    <label class="cesta-check">
+                        <input type="checkbox" checked> Me lo pido
+                    </label>
+                    <div class="cesta-cantidad">
+                        <span>Cant:</span>
+                        <button type="button">-</button>
+                        <span>1</span>
+                        <button type="button">+</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- articulo 3 -->
+            <article class="cesta-item">
+                <img src="img/kingston_nv2.jpg" alt="Kingston NV2 500GB" class="cesta-img">
+                <div class="cesta-info">
+                    <h3>Kingston NV2 500GB</h3>
+                    <p class="precio">39,99€</p>
+                </div>
+                <div class="cesta-controles">
+                    <label class="cesta-check">
+                        <input type="checkbox" checked> Me lo pido
+                    </label>
+                    <div class="cesta-cantidad">
+                        <span>Cant:</span>
+                        <button type="button">-</button>
+                        <span>1</span>
+                        <button type="button">+</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <!-- columna derecha: resumen y metodos de pago -->
+        <aside class="cesta-resumen">
+            <p class="pedido-numero">Pedido #0001</p>
+            <h3>Resumen</h3>
+            <p class="cesta-total">369,97€</p>
+
+            <div class="metodos-pago">
+                <button type="button" class="btn-pago btn-pago-oscuro">Pagar ahora</button>
+                <button type="button" class="btn-pago">Tarjeta de crédito</button>
+                <button type="button" class="btn-pago btn-paypal">PayPal</button>
+            </div>
+
+            <p class="pago-seguro">Pago seguro y protegido</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Socket & Byte. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

@@ -9,40 +9,48 @@
 </head>
 <body>
     <header>
-        <img src="img/logo.png" alt="Logo de Socket & Byte" class="logo">
+        <div class="header-izq">
+            <span class="btn-menu">☰</span>
+            <img src="img/logo.png" alt="Logo de Socket & Byte" class="logo">
+        </div>
         <h1 class="header-text">Socket & Byte</h1>
         <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        <div class="header-der">
+            <a href="cesta.html" class="header-link">Cesta</a>
+            <a href="login.html" class="header-link">Login</a>
+        </div>
     </header>
-    
+
     <nav class="main-nav">
         <ul>
             <li><a href="index.html">Inicio</a></li>
-            <li><a href="procesadores.html">Procesadores (CPU)</a></li>
+            <li><a href="procesadores.html" class="active" aria-current="page">Procesadores (CPU)</a></li>
             <li><a href="placas_base.html">Placas Base</a></li>
             <li><a href="memoria_ram.html">Memorias RAM</a></li>
             <li><a href="almacenamiento.html">Almacenamiento</a></li>
             <li><a href="tarjetas_graficas.html">Tarjetas Gráficas</a></li>
             <li><a href="refrigeracion.html">Refrigeración</a></li>
+            <li><a href="sobre_nosotros.html">Sobre Nosotros</a></li>
             <li><a href="contacto.html">Contacto</a></li>
         </ul>
     </nav>
     
     <nav class="breadcrumb">
-        <ol style="list-style: none; display: flex; gap: 0.5em; margin: 0; padding: 0;">
+        <ol>
             <li><a href="index.html">Inicio</a> &gt; </li>
-            <li style="color: white;">Procesadores (CPU)</li>
+            <li>Procesadores (CPU)</li>
         </ol>
     </nav>
 
 <main class="contenedor-principal">
     
-    <!-- COLUMNA IZQUIERDA: LISTA DE PRODUCTOS -->
+    <!-- columna izquierda: lista de productos -->
     <section class="seccion-catalogo">
         <h2 class="categoria-titulo">Procesadores (CPU)</h2>
 
-        <!-- PRODUCTO 1 -->
+        <!-- producto 1 -->
         <article class="producto">
-            <img src="img/placeholder.jpg" alt="Caja con X" class="producto-img">
+            <img src="img/i5_12400f.jpg" alt="Intel Core i5-12400F" class="producto-img">
             <div class="producto-info">
                 <div>
                     <h3>Intel Core i5-12400F</h3>
@@ -56,9 +64,9 @@
             </div>
         </article>
 
-        <!-- PRODUCTO 2 -->
+        <!-- producto 2 -->
         <article class="producto">
-            <img src="img/placeholder.jpg" alt="Caja con X" class="producto-img">
+            <img src="img/ryzen5_5600x.webp" alt="AMD Ryzen 5 5600X" class="producto-img">
             <div class="producto-info">
                 <div>
                     <h3>AMD Ryzen 5 5600X</h3>
@@ -75,45 +83,44 @@
         <p class="paginacion">[ ... ]</p>
     </section>
 
-    <!-- COLUMNA DERECHA: SIDEBAR DE OFERTAS -->
+    <!-- columna derecha: barra de ofertas -->
     <aside class="barra-ofertas">
         <div class="ofertas-cabecera">
             <h3>OFERTAS</h3>
-            <span class="icono-oferta">🏷️</span>
-        </div>
+                    </div>
 
         <ul class="lista-ofertas">
             <li>
                 <span class="oferta-nombre">MSI GeForce RTX 3060 Ventus 2X 12GB</span>
-                <span class="oferta-precios"><del>399,99€</del> <strong>49,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>399,99€</del> <strong>49,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Corsair Vengeance LPX 16GB (2x8GB)</span>
-                <span class="oferta-precios"><del>89,99€</del> <strong>49,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>89,99€</del> <strong>49,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Samsung 980 PRO 1TB</span>
-                <span class="oferta-precios"><del>189,99€</del> <strong>59,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>189,99€</del> <strong>59,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Gigabyte Radeon RX 6600 EAGLE 8GB</span>
-                <span class="oferta-precios"><del>399,99€</del> <strong>59,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>399,99€</del> <strong>59,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Cooler Master Hyper 212 RGB</span>
-                <span class="oferta-precios"><del>89,99€</del> <strong>49,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>89,99€</del> <strong>49,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">GIGABYTE B550M DS3H</span>
-                <span class="oferta-precios"><del>189,99€</del> <strong>59,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>189,99€</del> <strong>59,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Intel Core i5-12400F</span>
-                <span class="oferta-precios"><del>149,99€</del> <strong>49,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>149,99€</del> <strong>49,99€</strong></span>
             </li>
             <li>
                 <span class="oferta-nombre">Kingston FURY Beast 32GB (2x16GB)</span>
-                <span class="oferta-precios"><del>149,99€</del> <strong>59,99€</strong> 🏷️</span>
+                <span class="oferta-precios"><del>149,99€</del> <strong>59,99€</strong></span>
             </li>
         </ul>
     </aside>
