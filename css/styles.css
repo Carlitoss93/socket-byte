@@ -1,4 +1,4 @@
-/* plantilla base de estilos en tonos neutros */
+/* estilos base estilo boceto (balsamiq) */
 *{
     margin: 0;
     padding: 0;
@@ -7,31 +7,44 @@
 }
 
 body{
-    background-color: #f4f4f4;
-    color: #222;
+    background-color: #ffffff;
+    color: #222222;
 }
 
-/* cabecera con grid simetrico para centrar el titulo */
+/* cabecera con grid de 3 columnas simetricas para centrar el titulo */
 header{
-    background-color: #dddddd;
-    padding: 1em;
+    background-color: #ffffff;
+    padding: 0.75em 1em;
     display: grid;
-    grid-template-columns: 6em 1fr 6em; /* 3 columnas: logo, titulo centrado y hueco igual */
+    grid-template-columns: 12em 1fr 12em;
     grid-template-rows: auto auto;
     align-items: center;
+    border-bottom: 1px solid #cccccc;
 }
 
-header > a{
-    grid-row: 1 / span 2; /* el enlace del logo ocupa 2 filas de alto, como rowspan=2 */
+.header-izq{
+    grid-column: 1;
+    grid-row: 1 / span 2; /* ocupa 2 filas de alto, como rowspan=2 */
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+}
+
+.btn-menu{
+    background-color: #ffffff;
+    border: 1px solid #222222;
+    padding: 0.3em 0.55em;
+    font-size: 1.2em;
+    cursor: pointer;
 }
 
 .logo{
     display: block;
-    width: 5em;
+    width: 4.5em;
 }
 
 .header-text{
-    grid-column: 2; /* va en la columna central */
+    grid-column: 2; /* columna central */
     text-align: center;
     font-size: 2em;
 }
@@ -41,13 +54,30 @@ header > a{
     text-align: center;
     font-size: 1.1em;
     font-weight: normal;
-    color: #555;
+    color: #555555;
 }
 
-/* barra de navegacion y migas de pan */
+.header-der{
+    grid-column: 3;
+    grid-row: 1 / span 2; /* ocupa 2 filas a la derecha */
+    display: flex;
+    justify-content: flex-end; /* pega los enlaces a la derecha */
+    gap: 0.5em;
+}
+
+.header-link{
+    border: 1px solid #222222;
+    padding: 0.4em 0.8em;
+    color: #222222;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* barra de navegacion estilo botones unidos del boceto */
 nav{
-    background-color: #cccccc;
+    background-color: #f4f4f4;
     padding: 0.5em;
+    border-bottom: 1px solid #cccccc;
 }
 
 .main-nav ul{
@@ -55,30 +85,31 @@ nav{
     display: flex;
     justify-content: center; /* centra los enlaces en medio */
     flex-wrap: wrap; /* si no caben pasan abajo */
-    gap: 0.5em;
 }
 
 .main-nav a{
     display: inline-block;
-    padding: 0.5em 1em;
-    border-radius: 4px;
-    color: #222;
+    padding: 0.45em 0.9em;
+    border: 1px solid #222222;
+    background-color: #ffffff;
+    color: #222222;
     text-decoration: none;
+    font-size: 0.9em;
 }
 
 .main-nav a:hover{
-    background-color: #bbbbbb;
+    background-color: #e5e5e5;
 }
 
 .main-nav a.active{
-    background-color: #333333;
-    color: #ffffff;
+    background-color: #a0c4ff; /* azul del boceto para marcar la pagina activa */
 }
 
+/* migas de pan */
 .breadcrumb{
-    background-color: #e5e5e5;
-    padding: 0.5em 1.5em;
-    font-size: 0.9em;
+    background-color: #fafafa;
+    padding: 0.4em 1.5em;
+    font-size: 0.85em;
 }
 
 .breadcrumb ol{
@@ -88,26 +119,32 @@ nav{
 }
 
 .breadcrumb a{
-    color: #555;
+    color: #555555;
     text-decoration: none;
 }
 
 /* contenido principal */
 main{
     padding: 2em;
-    padding-bottom: 5em; /* hueco abajo para que el footer fijo no tape contenido */
+    padding-bottom: 5em; /* hueco abajo para que el footer fijo no tape nada */
     text-align: center;
+}
+
+main p{
+    margin-bottom: 0.5em;
 }
 
 .welcome-image{
     margin-top: 1em;
     width: 35em;
     max-width: 100%; /* evita que se salga en pantallas pequeñas */
+    border: 1px solid #222222;
 }
 
 /* pie de pagina fijo abajo */
 footer{
-    background-color: #dddddd;
+    background-color: #f4f4f4;
+    border-top: 1px solid #cccccc;
     text-align: center;
     padding: 1em;
     position: fixed;
@@ -115,7 +152,7 @@ footer{
     width: 100%;
 }
 
-/* layout de dos columnas para paginas de categoria */
+/* layout de dos columnas para las categorias */
 .contenedor-principal{
     display: flex;
     align-items: flex-start; /* alinea ambas columnas arriba */
@@ -129,7 +166,7 @@ footer{
 
 .categoria-titulo{
     font-size: 1.8em;
-    border-bottom: 2px solid #999;
+    border-bottom: 2px solid #222222;
     padding-bottom: 0.25em;
     margin-bottom: 1em;
 }
@@ -140,15 +177,15 @@ footer{
     align-items: flex-start;
     gap: 1.5em;
     background-color: #ffffff;
-    border: 1px solid #cccccc;
+    border: 1px solid #222222;
     padding: 1em;
     margin-bottom: 1.5em;
 }
 
 .producto-img{
-    width: 12em;
+    width: 13em;
     height: auto;
-    border: 1px solid #cccccc;
+    border: 1px solid #222222;
 }
 
 .producto-info{
@@ -180,11 +217,15 @@ footer{
 }
 
 .btn-carrito{
-    background-color: #333333;
-    color: #ffffff;
-    border: none;
+    background-color: #ffffff;
+    color: #222222;
+    border: 1px solid #222222;
     padding: 0.5em 1em;
     cursor: pointer;
+}
+
+.btn-carrito:hover{
+    background-color: #eeeeee;
 }
 
 .paginacion{
@@ -192,17 +233,17 @@ footer{
     margin-top: 1em;
 }
 
-/* barra lateral derecha */
+/* barra lateral derecha de ofertas */
 .barra-ofertas{
-    flex: 1; /* ocupa aprox el 25% del ancho */
+    flex: 1; /* ocupa aprox el 25% restante */
     min-width: 240px;
     background-color: #ffffff;
-    border: 1px solid #cccccc;
+    border: 2px solid #222222;
     padding: 1em;
 }
 
 .ofertas-cabecera{
-    border-bottom: 2px solid #999;
+    border-bottom: 2px solid #222222;
     padding-bottom: 0.4em;
     margin-bottom: 1em;
 }
@@ -222,5 +263,5 @@ footer{
 }
 
 .oferta-precios del{
-    color: #999;
+    color: #d93854; /* rojo para el precio tachado del boceto */
 }

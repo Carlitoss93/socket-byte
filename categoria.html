@@ -3,24 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Plantilla - Categoria</title>
+    <title>Socket & Byte - Plantilla Categoria</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/logo.png" type="image/x-icon">
 </head>
 <body>
     <!-- cabecera comun -->
     <header>
-        <a href="index.html"><img src="img/placeholder.jpg" alt="Logo" class="logo"></a>
-        <h1 class="header-text">Nombre de la web</h1>
-        <h2 class="header-subtext">Eslogan o descripcion corta</h2>
+        <div class="header-izq">
+            <button type="button" class="btn-menu">☰</button>
+            <a href="index.html"><img src="img/logo.png" alt="Logo de Socket & Byte" class="logo"></a>
+        </div>
+        <h1 class="header-text">Socket & Byte</h1>
+        <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        <div class="header-der">
+            <a href="#" class="header-link">Cesta</a>
+            <a href="#" class="header-link">Login</a>
+        </div>
     </header>
 
-    <!-- menu de navegacion principal -->
+    <!-- menu de navegacion -->
     <nav class="main-nav">
         <ul>
             <li><a href="index.html">Inicio</a></li>
-            <li><a href="categoria.html" class="active">Categoria 1</a></li>
-            <li><a href="categoria.html">Categoria 2</a></li>
-            <li><a href="categoria.html">Categoria 3</a></li>
+            <li><a href="categoria.html" class="active">Procesadores (CPU)</a></li>
+            <li><a href="categoria.html">Placas Base</a></li>
+            <li><a href="categoria.html">Memorias RAM</a></li>
+            <li><a href="categoria.html">Almacenamiento</a></li>
+            <li><a href="categoria.html">Tarjetas Gráficas</a></li>
+            <li><a href="categoria.html">Refrigeración</a></li>
+            <li><a href="#">Sobre Nosotros</a></li>
             <li><a href="#">Contacto</a></li>
         </ul>
     </nav>
@@ -29,25 +41,25 @@
     <nav class="breadcrumb">
         <ol>
             <li><a href="index.html">Inicio</a> &gt; </li>
-            <li>Categoria 1</li>
+            <li>Nombre de la categoría</li>
         </ol>
     </nav>
 
     <!-- layout a dos columnas: catalogo y barra lateral -->
     <main class="contenedor-principal">
 
-        <!-- columna izquierda: lista de productos -->
+        <!-- columna izquierda: lista generica de productos -->
         <section class="seccion-catalogo">
-            <h2 class="categoria-titulo">Nombre de la categoria</h2>
+            <h2 class="categoria-titulo">Nombre de la categoría</h2>
 
-            <!-- producto de ejemplo 1 -->
+            <!-- producto generico 1 -->
             <article class="producto">
-                <img src="img/placeholder.jpg" alt="Imagen del producto" class="producto-img">
+                <img src="img/placeholder.jpg" alt="Caja con X" class="producto-img">
                 <div class="producto-info">
                     <div>
                         <h3>Nombre del producto 1</h3>
-                        <p>Descripcion breve de las caracteristicas principales.</p>
-                        <p>Segundo parrafo con detalles tecnicos o compatibilidad.</p>
+                        <p>Breve descripción del producto y sus especificaciones principales.</p>
+                        <p>Información adicional sobre compatibilidad, formato o rendimiento.</p>
                     </div>
                     <div class="compra-zona">
                         <span class="precio">00,00€</span>
@@ -56,14 +68,14 @@
                 </div>
             </article>
 
-            <!-- producto de ejemplo 2 -->
+            <!-- producto generico 2 -->
             <article class="producto">
-                <img src="img/placeholder.jpg" alt="Imagen del producto" class="producto-img">
+                <img src="img/placeholder.jpg" alt="Caja con X" class="producto-img">
                 <div class="producto-info">
                     <div>
                         <h3>Nombre del producto 2</h3>
-                        <p>Descripcion breve de las caracteristicas principales.</p>
-                        <p>Segundo parrafo con detalles tecnicos o compatibilidad.</p>
+                        <p>Breve descripción del producto y sus especificaciones principales.</p>
+                        <p>Información adicional sobre compatibilidad, formato o rendimiento.</p>
                     </div>
                     <div class="compra-zona">
                         <span class="precio">00,00€</span>
@@ -75,7 +87,7 @@
             <p class="paginacion">[ ... ]</p>
         </section>
 
-        <!-- columna derecha: barra lateral de ofertas o destacados -->
+        <!-- columna derecha: barra lateral de ofertas generica -->
         <aside class="barra-ofertas">
             <div class="ofertas-cabecera">
                 <h3>OFERTAS</h3>
@@ -94,6 +106,10 @@
                     <span class="oferta-nombre">Producto en oferta 3</span>
                     <span class="oferta-precios"><del>99,99€</del> <strong>49,99€</strong></span>
                 </li>
+                <li>
+                    <span class="oferta-nombre">Producto en oferta 4</span>
+                    <span class="oferta-precios"><del>99,99€</del> <strong>49,99€</strong></span>
+                </li>
             </ul>
         </aside>
 
@@ -101,7 +117,7 @@
 
     <!-- pie de pagina -->
     <footer>
-        <p>&copy; 2026 Nombre de la web. Todos los derechos reservados.</p>
+        <p>&copy; 2026 Socket & Byte. Todos los derechos reservados.</p>
     </footer>
 </body>
 </html>
