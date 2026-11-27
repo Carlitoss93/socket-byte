@@ -37,9 +37,19 @@ header{
     border-radius: 6px;
     padding: 0.35em 0.6em;
     font-size: 1.3em;
+    cursor: pointer; /* da sensacion de boton clicable aunque aun no tenga js */
+}
+
+.btn-menu:hover{
+    background-color: #d6cfc3;
+}
+
+.btn-menu:active{
+    background-color: #c7bfb2; /* efecto al pulsar */
 }
 
 .logo{
+    display: block; /* quita el pequeno espacio extra debajo de la imagen */
     width: 5em;
     border-radius: 10px;
 }
