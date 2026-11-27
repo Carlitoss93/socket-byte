@@ -49,7 +49,7 @@ header{
 }
 
 .logo{
-    display: block; /* quita el pequeno espacio extra debajo de la imagen */
+    display: block; /* quita el pequeño espacio extra debajo de la imagen */
     width: 5em;
     border-radius: 10px;
 }
