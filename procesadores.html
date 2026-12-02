@@ -10,21 +10,52 @@
 <body>
     <header>
         <div class="header-izq">
-            <button type="button" class="btn-menu">☰</button>
+            <button type="button" class="btn-menu" onclick="abrirMenu()">☰</button>
             <a href="index.html"><img src="img/logo.png" alt="Logo de Socket & Byte" class="logo"></a>
         </div>
-        <h1 class="header-text">Socket & Byte</h1>
-        <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        <div class="header-centro">
+            <h1 class="header-text">Socket & Byte</h1>
+            <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
+        </div>
         <div class="header-der">
             <a href="cesta.html" class="header-link">Cesta</a>
             <a href="login.html" class="header-link">Login</a>
         </div>
     </header>
 
+    <aside id="menu" class="menu-lateral">
+        <div class="menu-cabecera">
+            <span>Hola, invitado</span>
+            <button type="button" class="btn-menu" onclick="abrirMenu()">X</button>
+        </div>
+
+        <h3>Productos</h3>
+        <ul>
+            <li><a href="procesadores.html">Procesadores (CPU)</a></li>
+            <li><a href="placas_base.html">Placas Base</a></li>
+            <li><a href="memoria_ram.html">Memorias RAM</a></li>
+            <li><a href="almacenamiento.html">Almacenamiento</a></li>
+            <li><a href="tarjetas_graficas.html">Tarjetas Gráficas</a></li>
+            <li><a href="refrigeracion.html">Refrigeración</a></li>
+        </ul>
+
+        <h3>Mi cuenta</h3>
+        <ul>
+            <li><a href="cesta.html">Cesta</a></li>
+            <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+
+        <h3>Empresa</h3>
+        <ul>
+            <li><a href="sobre_nosotros.html">Sobre nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </aside>
+
     <nav class="main-nav">
         <ul>
             <li><a href="index.html">Inicio</a></li>
-            <li><a href="procesadores.html" class="active" aria-current="page">Procesadores (CPU)</a></li>
+            <li><a href="procesadores.html" class="active">Procesadores (CPU)</a></li>
             <li><a href="placas_base.html">Placas Base</a></li>
             <li><a href="memoria_ram.html">Memorias RAM</a></li>
             <li><a href="almacenamiento.html">Almacenamiento</a></li>
@@ -59,7 +90,7 @@
                 </div>
                 <div class="compra-zona">
                     <span class="precio">49,99€</span>
-                    <button class="btn-carrito">Añadir a la cesta</button>
+                    <a href="cesta.html" class="btn-carrito">Añadir a la cesta</a>
                 </div>
             </div>
         </article>
@@ -75,7 +106,7 @@
                 </div>
                 <div class="compra-zona">
                     <span class="precio">59,99€</span>
-                    <button class="btn-carrito">Añadir a la cesta</button>
+                    <a href="cesta.html" class="btn-carrito">Añadir a la cesta</a>
                 </div>
             </div>
         </article>
@@ -83,7 +114,7 @@
         <p class="paginacion">[ ... ]</p>
     </section>
 
-    <!-- columna derecha: barra de ofertas -->
+    <!-- columna derecha: barra de ofertas  (son todas iguales) -->
     <aside class="barra-ofertas">
         <div class="ofertas-cabecera">
             <h3>OFERTAS</h3>
@@ -130,5 +161,6 @@
     <footer>
         <p>&copy; 2026 Socket & Byte. Todos los derechos reservados.</p>
     </footer>
+    <script src="js/menu.js"></script>
 </body>
 </html>
