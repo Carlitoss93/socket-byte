@@ -18,8 +18,8 @@
             <h2 class="header-subtext">Hardware para un rendimiento extremo</h2>
         </div>
         <div class="header-der">
-            <a href="cesta.html" class="header-link">Cesta</a>
-            <a href="login.html" class="header-link active">Login</a>
+            <a href="cesta.html" class="header-cesta">Cesta</a>
+            <a href="login.html" class="header-login">Login</a>
         </div>
     </header>
 
@@ -77,9 +77,9 @@
         <section class="login-caja">
             <h2>Inicia sesión para continuar</h2>
 
-            <form class="login-form">
-                <input type="text" id="usuario" name="usuario" placeholder="Email o usuario" required>
-                <input type="password" id="password" name="password" placeholder="Contraseña" required>
+            <form name="formLogin" class="login-form" onsubmit="return validarLogin()">
+                <input type="text" id="usuario" name="usuario" placeholder="Email o usuario">
+                <input type="password" id="password" name="password" placeholder="Contraseña">
 
                 <label class="login-recordar">
                     <input type="checkbox" name="recordar"> Recordar este usuario
@@ -102,5 +102,6 @@
         <p>&copy; 2026 Socket & Byte. Todos los derechos reservados.</p>
     </footer>
     <script src="js/menu.js"></script>
+    <script src="js/validacion.js"></script>
 </body>
 </html>

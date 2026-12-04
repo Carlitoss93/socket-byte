@@ -1,394 +1,395 @@
-/* general (para todas las paginas) */
+/* estilos generales (para todas las paginas) */
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box; /* para que el padding y los bordes no sumen ancho extra */
+    box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-
 body {
-    background-color: #f7f5f0;
-    color: #1c1917;
-    min-height: 100vh; /* para que ocupe minimo toda la pantalla y el footer quede abajo */
+    background-color: #f6f4ef;
+    color: #222222;
+    min-height: 100vh; /* para que el footer quede siempre abajo */
     display: flex;
     flex-direction: column;
 }
-
 a {
-    color: #1c1917;
-    text-decoration: none; /* quita el subrayado feo de los enlaces */
+    color: #222222;
+    text-decoration: none;
 }
 
 /* cabecera */
 header {
-    background-color: #f0ede6;
-    padding: 0.8em 1.2em;
+    background-color: #efeae0;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap; /* si no cabe en una fila pasa abajo */
-    gap: 1em;
-    border-bottom: 1px solid #dfd9ce;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #ddd6c8;
 }
-
 .header-izq {
-    flex: 1; /* ocupa lo mismo que la derecha para que el titulo quede centrado */
+    flex: 1;
     display: flex;
     align-items: center;
-    gap: 0.75em;
+    gap: 12px;
 }
-
 .header-centro {
     text-align: center;
 }
-
 .header-der {
     flex: 1;
     display: flex;
-    justify-content: flex-end; /* pega cesta y login a la derecha */
-    gap: 0.5em;
+    justify-content: flex-end;
+    gap: 10px;
 }
-
 .logo {
-    display: block; /* quita un hueco que salia debajo de la imagen */
-    width: 5em;
-    border-radius: 10px;
+    display: block;
+    width: 80px;
+    border-radius: 8px;
 }
-
 .header-text {
     font-size: 2em;
 }
-
 .header-subtext {
     font-size: 1.1em;
     font-weight: normal;
-    color: #78716c;
+    color: #666666;
 }
 
-/* menu de navegacion, migas de pan y footer */
+/* barra de navegacion y migas de pan */
 nav {
-    background-color: #eae5dc;
-    padding: 0.5em;
-    border-bottom: 1px solid #d8d1c5;
+    background-color: #e8e3d8;
+    padding: 8px;
+    border-bottom: 1px solid #ddd6c8;
 }
-
+.main-nav ul, .breadcrumb ol, .menu-lateral ul {
+    list-style: none;
+}
 .main-nav ul, .breadcrumb ol {
-    list-style: none; /* quita los puntos y numeros de las listas */
     display: flex;
-    gap: 0.4em;
+    gap: 8px;
 }
-
 .main-nav ul {
     justify-content: center;
     flex-wrap: wrap;
 }
-
 .main-nav a {
-    display: inline-block; /* para que haga bien el padding arriba y abajo */
-    padding: 0.5em 1em;
+    display: inline-block;
+    padding: 8px 14px;
     border-radius: 6px;
 }
-
 .main-nav a:hover {
-    background-color: #dcd5c9;
+    background-color: #dad3c6;
 }
-
-.main-nav a.active, .header-link.active {
-    background-color: #1c1917; /* marca en la pagina en donde estas */
-    color: #f7f5f0;
+.main-nav a.active {
+    background-color: #222222;
+    color: #f6f4ef;
 }
-
 .breadcrumb {
-    background-color: #f3f0ea;
-    padding: 0.5em 1.5em;
+    background-color: #f2eee6;
+    padding: 8px 20px;
     font-size: 0.9em;
 }
 
+/* contenido principal y pie de pagina */
 main {
-    flex: 1; /* footer hacia el fondo de la pantalla */
-    padding: 2em;
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
     text-align: center;
 }
-
 main p {
     line-height: 1.5;
-    margin-bottom: 0.6em;
-    color: #44403c;
+    margin-bottom: 10px;
+    color: #555555;
 }
-
 footer {
-    background-color: #f0ede6;
-    color: #57534e;
+    background-color: #efeae0;
+    color: #555555;
     text-align: center;
-    padding: 1em;
-    border-top: 1px solid #dfd9ce;
+    padding: 15px;
+    border-top: 1px solid #ddd6c8;
 }
 
-/* tarjetas, botones y dos columnas (para los colores, formas, etc)*/
-.producto, .barra-ofertas, .formulario-contacto, .login-caja, .cesta-item, .cesta-resumen, .sobre-imagen {
+/* cajas blancas y botones */
+.producto, .barra-ofertas, .login-caja, .cesta-item, .cesta-resumen {
     background-color: #ffffff;
-    border: 1px solid #e2ddd3;
-    border-radius: 10px;
-    padding: 1.2em;
+    border: 1px solid #ddd6c8;
+    border-radius: 8px;
+    padding: 20px;
 }
-
-.btn-menu, .header-link, .btn-social, .btn-pago, .cesta-cantidad button {
-    background-color: #e7e2d8;
-    color: #1c1917;
-    border: 1px solid #d4cdc0;
+.btn-menu, .header-login, .btn-social, .btn-pago, .cesta-cantidad button {
+    background-color: #e8e3d8;
+    color: #222222;
+    border: 1px solid #cfc7b8;
     border-radius: 6px;
-    padding: 0.45em 0.9em;
-    cursor: pointer; /* cambia a manita al pasar el raton */
-}
-
-.btn-menu:hover, .header-link:hover, .btn-social:hover, .btn-pago:hover, .cesta-cantidad button:hover {
-    background-color: #d6cfc3;
-}
-
-.btn-carrito, .btn-login, .formulario-botones button, .btn-pago-oscuro {
-    background-color: #1c1917;
-    color: #f7f5f0;
-    border: none;
-    border-radius: 6px;
-    padding: 0.6em 1.2em;
+    padding: 8px 15px;
     cursor: pointer;
 }
-
-.btn-carrito:hover, .btn-login:hover, .formulario-botones button:hover, .btn-pago-oscuro:hover {
-    background-color: #44403c;
+.btn-menu {
+    padding: 6px 12px;
+}
+.cesta-cantidad button {
+    padding: 4px 10px;
+}
+.btn-menu:hover,.header-login:hover, .btn-social:hover, .btn-pago:hover, .cesta-cantidad button:hover {
+    background-color: #dad3c6;
+}
+.header-cesta, .btn-carrito, .btn-login, .formulario-botones button, .btn-pago-oscuro {
+    background-color: #222222;
+    color: #f6f4ef;
+    border: 1px solid #222222;
+    border-radius: 6px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+ .header-cesta:hover, .btn-carrito:hover, .btn-login:hover, .formulario-botones button:hover, .btn-pago-oscuro:hover {
+    background-color: #444444;
+}
+.btn-carrito, .btn-login, .formulario-botones button, .btn-pago-oscuro {
+    border: none;
+    padding: 10px 18px;
 }
 
+/* layouts a dos columnas */
 .contenedor-principal, .contacto-layout, .cesta-layout, .sobre-layout {
     display: flex;
-    align-items: flex-start; /* alinea las dos columnas arriba */
+    align-items: flex-start;
     flex-wrap: wrap;
-    gap: 2em;
+    gap: 25px;
     text-align: left;
 }
 
 /* pagina de inicio (index.html) */
 .welcome-image {
-    margin-top: 1em;
-    width: 40em;
-    max-width: 100%; /* para que no se salga si la ventana es estrecha */
-    border-radius: 8px;
-}
-
-/* paginas de productos (procesadores, placas, ram, almacenamiento, graficas, refrigeracion) */
-.seccion-catalogo {
-    flex: 2; /* ocupa el doble de espacio que la barra de la derecha */
-    min-width: 280px;
-}
-
-.barra-ofertas {
-    flex: 1;
-    min-width: 240px;
-}
-
-.categoria-titulo, .ofertas-cabecera, .formulario-contacto h2 {
-    border-bottom: 2px solid #d6d0c4;
-    padding-bottom: 0.35em;
-    margin-bottom: 1em;
-}
-
-.producto, .cesta-item {
-    display: flex;
-    align-items: flex-start;
-    flex-wrap: wrap; /* si la pantalla es estrecha la foto y el texto se apilan */
-    gap: 1.5em;
-    margin-bottom: 1.5em;
-}
-
-.producto-img {
-    width: 14em;
+    margin-top: 15px;
+    width: 640px;
     max-width: 100%;
     border-radius: 8px;
 }
 
+/* paginas de productos (procesadores, placas, ram, almacenamiento, graficas, refrigeracion) */
+.seccion-catalogo, .cesta-lista, .sobre-texto {
+    flex: 2;
+    min-width: 280px;
+}
+.barra-ofertas {
+    flex: 1;
+    min-width: 240px;
+}
+.categoria-titulo, .ofertas-cabecera {
+    border-bottom: 2px solid #cfc7b8;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+.producto, .cesta-item {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.producto-img {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 8px;
+}
 .producto-info, .cesta-info {
-    flex: 1; /* se estira para llenar el resto de la tarjeta */
+    flex: 1;
     min-width: 220px;
 }
-
 .compra-zona, .formulario-botones {
     display: flex;
-    justify-content: space-between; /* separa precio y boton a cada lado */
+    justify-content: space-between;
     align-items: center;
-    margin-top: 1em;
+    margin-top: 15px;
 }
-
 .precio, .cesta-total {
     font-size: 1.5em;
     font-weight: bold;
 }
-
+.paginacion, .login-separador {
+    text-align: center;
+    color: #666666;
+    margin: 15px 0 10px;
+    font-size: 0.9em;
+}
 .lista-ofertas {
     list-style: none;
 }
-
 .lista-ofertas li {
-    margin-bottom: 0.9em;
-    font-size: 0.85em;
+    border-bottom: 1px solid #ddd6c8;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+    font-size: 0.9em;
 }
-
 .oferta-nombre {
-    display: block; /* mete el nombre en su propia linea encima del precio */
+    display: block;
 }
-
 .oferta-precios del {
-    color: #991b1b; /* rojo oscuro para el precio viejo tachado */
+    color: #a82424;
 }
 
 /* pagina de contacto (contacto.html) */
-.contacto-info, .formulario-contacto {
+.contacto-info {
     flex: 1;
-    min-width: 240px;
+    min-width: 260px;
 }
-
 .contacto-datos {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.5em;
-    margin: 1em 0;
+    gap: 20px;
+    margin: 15px 0;
 }
-
 .mapa-contenedor img {
     width: 85%;
     max-width: 100%;
     border-radius: 8px;
 }
-
+.formulario-contacto {
+    flex: 1;
+    min-width: 260px;
+    background-color: #ffffff;
+    border: 1px solid #cfc7b8;
+    border-radius: 6px;
+    padding: 20px;
+}
+.formulario-contacto h2 {
+    background-color: #efeae0;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    margin-bottom: 15px;
+    border: 1px solid #ddd6c8;
+}
 .formulario-contacto form, .login-form, .metodos-pago {
     display: flex;
-    flex-direction: column; /* pone los campos uno debajo de otro */
-    gap: 0.8em;
+    flex-direction: column;
+    gap: 12px;
 }
-
 .formulario-contacto input, .formulario-contacto textarea, .login-form input {
     width: 100%;
-    padding: 0.6em;
-    border: 1px solid #d4cdc0;
+    padding: 10px;
+    border: 1px solid #cfc7b8;
     border-radius: 6px;
+}
+.formulario-contacto textarea {
+    min-height: 90px;
+    resize: vertical;
 }
 
 /* pagina de login y pago (login.html y pago.html) */
 .login-caja {
     max-width: 400px;
-    margin: 1em auto; /* centra la caja en mitad de la pagina */
+    margin: 15px auto;
     text-align: left;
 }
-
 .login-caja h2 {
     text-align: center;
+    margin-bottom: 15px;
 }
-
 .login-recordar {
     display: flex;
     align-items: center;
-    gap: 0.5em;
+    gap: 8px;
 }
-
 .login-recordar input {
-    width: auto; /* para que el cuadradito del check no ocupe todo el ancho */
+    width: auto; /* para que el check no ocupe todo el ancho */
 }
-
 .login-social {
     display: flex;
-    gap: 0.5em;
-    margin-top: 0.8em;
+    gap: 10px;
 }
-
 .btn-social {
-    flex: 1; /* reparte el ancho igual entre google, twitter y facebook */
+    flex: 1;
     text-align: center;
+}
+.btn-pago {
+    display: block;
+    text-align: center;
+}
+.login-caja .btn-pago {
+    margin-top: 15px;
 }
 
 /* pagina de cesta (cesta.html) */
-.cesta-lista {
-    flex: 2;
-    min-width: 280px;
-}
-
 .cesta-resumen {
     flex: 1;
     min-width: 240px;
     text-align: center;
 }
-
+.pedido-numero, .pago-seguro {
+    font-size: 0.9em;
+    color: #666666;
+    margin-top: 10px;
+}
 .cesta-img {
-    width: 7em;
+    width: 110px;
     border-radius: 8px;
 }
-
 .cesta-controles {
     display: flex;
     flex-direction: column;
-    align-items: flex-end; /* alinea el check y cantidad a la derecha */
-    gap: 0.6em;
+    align-items: flex-end;
+    gap: 10px;
+}
+.cesta-check {
+    cursor: pointer;
+    font-size: 0.95em;
 }
 
 /* pagina sobre nosotros (sobre_nosotros.html) */
 .sobre-imagen {
     flex: 1;
     min-width: 240px;
-    background-color: #f0ede6;
+    background-color: #efeae0;
+    border: 1px solid #ddd6c8;
+    border-radius: 8px;
+    padding: 20px;
     text-align: center;
 }
-
 .sobre-imagen img {
-    width: 15em;
+    width: 240px;
     max-width: 100%;
 }
-
-.sobre-texto {
-    flex: 2;
-    min-width: 280px;
-}
-
 /* menu lateral (se abre con js al pulsar el boton) */
 .menu-lateral {
-    display: none; /* escondido por defecto */
+    display: none;
     position: fixed;
     top: 0;
     left: 0;
     width: 230px;
     height: 100%;
-    background-color: #f0ede6;
-    border-right: 1px solid #dfd9ce;
-    padding: 1.2em;
+    background-color: #efeae0;
+    border-right: 1px solid #ddd6c8;
+    padding: 20px;
     text-align: left;
 }
-
 .menu-lateral.abierto {
     display: block; /* aparece cuando el js le pone la clase abierto */
 }
-
 .menu-cabecera {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #d6d0c4;
-    padding-bottom: 0.6em;
-    margin-bottom: 1em;
+    border-bottom: 1px solid #cfc7b8;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
     font-weight: bold;
 }
-
 .menu-lateral h3 {
-    font-size: 0.85em;
-    color: #78716c;
-    margin: 1em 0 0.4em;
+    font-size: 0.9em;
+    color: #666666;
+    margin: 15px 0 6px;
 }
-
-.menu-lateral ul {
-    list-style: none;
-}
-
 .menu-lateral a {
     display: block;
-    padding: 0.35em 0.5em;
+    padding: 6px 8px;
     border-radius: 6px;
 }
-
 .menu-lateral a:hover {
-    background-color: #dcd5c9;
+    background-color: #dad3c6;
 }
